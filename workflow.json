@@ -1,0 +1,11 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "User Query", "nodeCategory": "input"},
+    {"id": "hubspot_agent", "type": "Agent", "label": "HubSpot Data Agent", "nodeCategory": "agent"},
+    {"id": "output_node", "type": "Output", "label": "CRM Results", "nodeCategory": "end"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "hubspot_agent"},
+    {"source": "hubspot_agent", "target": "output_node"}
+  ]
+}

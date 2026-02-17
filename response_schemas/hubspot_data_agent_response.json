@@ -1,0 +1,60 @@
+{
+  "agent_name": "HubSpot Data Agent",
+  "agent_id": "6994bb64002a67197d38f190",
+  "description": "Connects to HubSpot CRM to fetch contacts, companies, and deals based on user queries. Interprets natural language requests, calls appropriate HubSpot API actions, and returns structured CRM data for display.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "data_type": "string",
+    "records": [
+      {
+        "id": "string",
+        "name": "string",
+        "email": "string",
+        "phone": "string",
+        "domain": "string",
+        "industry": "string",
+        "job_title": "string",
+        "lifecycle_stage": "string",
+        "deal_stage": "string",
+        "amount": "string",
+        "deal_type": "string",
+        "close_date": "string",
+        "company_name": "string",
+        "num_employees": "string",
+        "type": "string",
+        "last_activity": "string",
+        "properties": {}
+      }
+    ],
+    "total_count": "number",
+    "summary": "string"
+  },
+  "example_response": {
+    "data_type": "The type of CRM data returned",
+    "records": [
+      {
+        "id": "Record ID",
+        "name": "Primary name field",
+        "email": "Email if applicable",
+        "phone": "Phone if applicable",
+        "domain": "Domain if applicable",
+        "industry": "Industry if applicable",
+        "job_title": "Job title if applicable",
+        "lifecycle_stage": "Lifecycle stage if applicable",
+        "deal_stage": "Deal stage if applicable",
+        "amount": "Deal amount if applicable",
+        "deal_type": "Deal type if applicable",
+        "close_date": "Close date if applicable",
+        "company_name": "Company name if applicable",
+        "num_employees": "Number of employees if applicable",
+        "type": "Company type if applicable",
+        "last_activity": "Last activity date",
+        "properties": {}
+      }
+    ],
+    "total_count": 0,
+    "summary": "Natural language summary of the results"
+  }
+}

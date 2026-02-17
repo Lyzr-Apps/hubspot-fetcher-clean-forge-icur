@@ -1,0 +1,33 @@
+{
+  "agent_name": "HubSpot Data Agent",
+  "agent_id": "6994bb64002a67197d38f190",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "data_type": "string (contacts | companies | deals | mixed)",
+    "records": [
+      {
+        "id": "string",
+        "name": "string",
+        "email": "string (optional)",
+        "phone": "string (optional)",
+        "domain": "string (optional)",
+        "industry": "string (optional)",
+        "job_title": "string (optional)",
+        "lifecycle_stage": "string (optional)",
+        "deal_stage": "string (optional)",
+        "amount": "string (optional)",
+        "deal_type": "string (optional)",
+        "close_date": "string (optional)",
+        "company_name": "string (optional)",
+        "num_employees": "string (optional)",
+        "type": "string (optional)",
+        "last_activity": "string (optional)",
+        "properties": "object (optional additional properties)"
+      }
+    ],
+    "total_count": "integer",
+    "summary": "string"
+  }
+}
